@@ -1,0 +1,19 @@
+### Variable de base
+@url = http://localhost:8080/api/v1/software-engineers
+
+### GET: Obtener todos los ingenieros
+GET {{url}}
+
+###
+### POST: Crear un nuevo ingeniero (como tú)
+POST {{url}}
+Content-Type: application/json
+
+{
+  "name": "Samuel Javier",
+  "techStack": "Python, Machine Learning, Java, Spring"
+}
+
+###
+### GET: Buscar por ID (El que acabamos de crear)
+GET {{url}}/1
